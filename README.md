@@ -32,6 +32,13 @@ The extension never changes YouTube's embedded player, either inside LibreHost Y
 websites. Links you open from LibreHost YT itself, such as its Watch on YouTube button for videos
 that can't play in the app, go to YouTube as you meant them to.
 
+## Other front ends
+
+LibreHost YT Links was made for LibreHost YT, but it simply sends YouTube addresses to the address
+you choose, in YouTube's own layout. That also suits other front ends that use the same addresses,
+such as an Invidious instance: enter its address on the Options page. Piped writes search addresses
+differently, so searches won't land there.
+
 ## Install
 
 The extension needs a LibreHost YT that you can already open in your browser.
