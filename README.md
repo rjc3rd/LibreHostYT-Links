@@ -23,6 +23,8 @@ before it sends anything, so YouTube never receives the visit.
 | `youtube.com/channel/UC…` | the channel |
 | `youtube.com/results?search_query=…` | the search |
 
+![Typing youtube.com opens Subscriptions in LibreHost YT](media/screenshot-subscriptions.webp)
+
 Everything else stays on YouTube, including channel names that start with @ (`youtube.com/@name`),
 YouTube Music and YouTube Studio, because the app can't open those yet.
 
