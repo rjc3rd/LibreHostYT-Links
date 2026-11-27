@@ -55,6 +55,8 @@ ask about separately: `webRequest` and `webRequestBlocking`, which let an extens
 page before the request is sent, and `storage`, which remembers your app's address and the on/off
 button.
 
+The full privacy policy is in [PRIVACY.md](PRIVACY.md).
+
 ## For developers
 
 ```
