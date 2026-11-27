@@ -10,6 +10,8 @@ open a bookmark, the extension sends you to the same video, Short, playlist, cha
 your LibreHost YT, and the address bar shows your app's address. The browser makes the switch
 before it sends anything, so YouTube never receives the visit.
 
+![A YouTube link opening in LibreHost YT: the address bar shows yt.librehost.lan instead of youtube.com](media/screenshot-link.webp)
+
 ## What it opens in the app
 
 | YouTube address | Opens in LibreHost YT |
