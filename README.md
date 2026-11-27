@@ -1,3 +1,5 @@
+<img src="media/icon-128.png" alt="" width="64" height="64" align="right">
+
 # LibreHost YT Links
 
 A browser extension for Firefox and LibreWolf that opens YouTube links in your own
