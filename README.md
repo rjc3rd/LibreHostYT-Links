@@ -50,7 +50,7 @@ address and whether the extension is turned on.
 
 When you install it, Firefox asks you to allow access to your data for sites in the youtube.com
 domain and for youtu.be. The extension needs that to see those addresses and send you to your app
-instead. It has no access to any other website. It also uses two permissions that Firefox does not
+instead. It has no access to any other website. It also uses permissions that Firefox does not
 ask about separately: `webRequest` and `webRequestBlocking`, which let an extension redirect a
 page before the request is sent, and `storage`, which remembers your app's address and the on/off
 button.
