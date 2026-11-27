@@ -1,0 +1,44 @@
+{
+  "manifest_version": 2,
+  "name": "LibreHost YT Links",
+  "version": "1.0.0",
+  "description": "Opens YouTube links in your own LibreHost YT instead of on youtube.com.",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "storage",
+    "*://youtube.com/*",
+    "*://www.youtube.com/*",
+    "*://m.youtube.com/*",
+    "*://youtu.be/*"
+  ],
+  "background": {
+    "scripts": [
+      "redirect.js",
+      "background.js"
+    ]
+  },
+  "browser_action": {
+    "default_icon": "icon.svg",
+    "default_title": "LibreHost YT Links"
+  },
+  "options_ui": {
+    "page": "options.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "librehost-yt-links@librehost",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "homepage_url": "https://github.com/rjc3rd/LibreHostYT-Links"
+}

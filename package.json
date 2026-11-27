@@ -1,0 +1,12 @@
+{
+  "name": "librehost-yt-links",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Browser extension that opens YouTube links in your own LibreHost YT",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "bash build.sh"
+  }
+}

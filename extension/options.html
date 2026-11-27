@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>LibreHost YT Links</title>
+<style>
+  body { font: 14px/1.5 system-ui, sans-serif; margin: 16px; max-width: 34em; color-scheme: light dark; }
+  label { display: block; font-weight: 600; margin-bottom: 4px; }
+  input { width: 100%; box-sizing: border-box; padding: 6px 8px; font: inherit; }
+  button { margin-top: 10px; padding: 6px 14px; font: inherit; }
+  p { margin: 8px 0; }
+  .note { opacity: .75; font-size: 13px; }
+  #msg { min-height: 1.5em; }
+</style>
+<form id="f">
+  <label for="base">Address of your LibreHost YT</label>
+  <input id="base" type="url" placeholder="https://yt.librehost.lan" required>
+  <button type="submit">Save</button>
+  <p id="msg" role="status"></p>
+</form>
+<p class="note">Use the address you open the app with, for example https://yt.librehost.lan or
+http://192.168.1.50. YouTube links for videos, Shorts, playlists, channels and searches then open
+there. Links the app can't open, such as channel names starting with @, still go to YouTube.</p>
+<p class="note">To turn the extension off for a while, click its button in the toolbar. It then
+shows "off", and YouTube links open on YouTube until you click it again.</p>
+<script src="redirect.js"></script>
+<script src="options.js"></script>
