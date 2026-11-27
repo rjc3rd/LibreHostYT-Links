@@ -21,12 +21,13 @@ before it sends anything, so YouTube never receives the visit.
 | `youtube.com/shorts/…` and `youtube.com/live/…` | the video |
 | `youtube.com/playlist?list=…` | the playlist |
 | `youtube.com/channel/UC…` | the channel |
+| `youtube.com/@name`, `youtube.com/c/…`, `youtube.com/user/…` | the channel (needs LibreHost YT 0.4.2 or newer) |
 | `youtube.com/results?search_query=…` | the search |
 
 ![Typing youtube.com opens Subscriptions in LibreHost YT](media/screenshot-subscriptions.webp)
 
-Everything else stays on YouTube, including channel names that start with @ (`youtube.com/@name`),
-YouTube Music and YouTube Studio, because the app can't open those yet.
+Everything else stays on YouTube, including YouTube Music, YouTube Studio and your YouTube account
+pages, because the app can't open those.
 
 The extension never changes YouTube's embedded player, either inside LibreHost YT or on other
 websites. Links you open from LibreHost YT itself, such as its Watch on YouTube button for videos

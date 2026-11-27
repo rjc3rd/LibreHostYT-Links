@@ -23,8 +23,17 @@ test('playlists, channels, searches and the home page', () => {
   assert.equal(appPath('https://www.youtube.com/feed/subscriptions'), '/');
 });
 
+test('channel names: @name, /c/ and /user/ open the channel', () => {
+  assert.equal(appPath('https://www.youtube.com/@NetworkChuck'), '/@NetworkChuck');
+  assert.equal(appPath('https://m.youtube.com/@WolfgangsChannel/videos'), '/@WolfgangsChannel');
+  assert.equal(appPath('https://www.youtube.com/@NetworkChuck?si=abc'), '/@NetworkChuck');
+  assert.equal(appPath('https://www.youtube.com/c/NetworkChuck'), '/c/NetworkChuck');
+  assert.equal(appPath('https://www.youtube.com/user/Vsauce/featured'), '/user/Vsauce');
+  assert.equal(appPath('https://www.youtube.com/@J%C3%BCrgen'), '/@J%C3%BCrgen');
+});
+
 test('what the app cannot open stays on YouTube', () => {
-  for (const u of ['https://www.youtube.com/@mkbhd', 'https://www.youtube.com/c/Name', 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+  for (const u of ['https://www.youtube.com/embed/dQw4w9WgXcQ', 'https://www.youtube.com/@name/community/x', 'https://www.youtube.com/account',
     'https://music.youtube.com/watch?v=dQw4w9WgXcQ', 'https://studio.youtube.com/', 'https://www.youtube.com/watch?v=short',
     'https://www.youtube.com/watch', 'https://www.youtube.com/results?search_query=', 'https://youtu.be/', 'https://accounts.google.com/',
     'https://www.youtube.com.evil.example/watch?v=dQw4w9WgXcQ', 'ftp://www.youtube.com/watch?v=dQw4w9WgXcQ', 'not a url']) {

@@ -1,7 +1,6 @@
 // Which YouTube addresses LibreHost YT can open, and where. Shared by the extension's
 // background script and the tests (tests/companion.test.js). Anything the app can't open
-// (channel handles like youtube.com/@name, YouTube Music, Studio, sign-in) returns null and
-// stays on YouTube.
+// (YouTube Music, Studio, sign-in, settings) returns null and stays on YouTube.
 (function (root) {
   const VIDEO = /^[\w-]{11}$/;
   const LIST = /^[\w-]{10,64}$/;
@@ -38,6 +37,8 @@
     if ((m = /^\/(?:shorts|live|v|e)\/([\w-]{11})$/.exec(p))) return watch(m[1], q);
     if (p === '/playlist') return LIST.test(q.get('list') || '') ? `/playlist?list=${q.get('list')}` : null;
     if ((m = /^\/channel\/(UC[\w-]{22})(?:\/(?:videos|featured|shorts|streams|playlists))?$/.exec(p))) return `/channel/${m[1]}`;
+    // Channel names: youtube.com/@name and the older /c/name and /user/name (needs LibreHost YT 0.4.2).
+    if ((m = /^\/(@[^/]{1,300}|c\/[^/]{1,300}|user\/[^/]{1,300})(?:\/(?:videos|featured|shorts|streams|playlists|about))?$/.exec(p))) return `/${m[1]}`;
     if (p === '/results') { const s = (q.get('search_query') || q.get('q') || '').trim(); return s ? `/search?q=${encodeURIComponent(s)}` : null; }
     if (p === '/' || p === '/feed/subscriptions') return '/';
     return null;
