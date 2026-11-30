@@ -37,8 +37,9 @@ that can't play in the app, go to YouTube as you meant them to.
 
 The extension needs a LibreHost YT that you can already open in your browser.
 
-1. Install LibreHost YT Links from Mozilla's add-on site (the link will be here once Mozilla has
-   reviewed it).
+1. Install LibreHost YT Links from Mozilla's add-on site:
+   [addons.mozilla.org/firefox/addon/librehost-yt-links](https://addons.mozilla.org/firefox/addon/librehost-yt-links/).
+   It works in Firefox and LibreWolf.
 2. Open the extension's options (`about:addons` → LibreHost YT Links → Options) and type the
    address you open your LibreHost YT with, for example `https://yt.librehost.lan` or
    `http://192.168.1.50`. The extension starts with `https://yt.librehost.lan`.
